@@ -53,14 +53,14 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="flex items-center gap-6">
             <span className="hidden sm:inline-flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-amber-400" />
-              <span>Hà Nội • TP.HCM • Đà Nẵng</span>
+              <span>TP. Vinh • Cửa Lò • Diễn Châu (Nghệ An)</span>
             </span>
             <a
-              href="tel:0988333888"
+              href="tel:0886186777"
               className="inline-flex items-center gap-1.5 text-amber-300 font-bold hover:text-amber-100 transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
-              Hotline VIP: 0988.333.888
+              Hotline VIP: 0886.186.777
             </a>
           </div>
         </div>
@@ -84,14 +84,14 @@ export const Header: React.FC<HeaderProps> = ({
             <div>
               <div className="flex items-center gap-1.5">
                 <span className="font-serif text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 uppercase">
-                  Sơn Hải Vương
+                  Dê Vườn Xoài
                 </span>
                 <span className="text-[10px] bg-amber-500 text-zinc-950 font-extrabold px-1.5 py-0.2 rounded uppercase">
                   VIP
                 </span>
               </div>
               <p className="text-[11px] text-amber-400/80 tracking-widest uppercase font-mono font-medium">
-                Dê • Gà • Hải Sản Premium
+                Dê Núi • Gà Đồi • Hải Sản Nghệ An
               </p>
             </div>
           </button>
@@ -226,8 +226,8 @@ export const Header: React.FC<HeaderProps> = ({
 
             <div className="pt-4 border-t border-zinc-800 flex items-center justify-between text-xs text-zinc-400">
               <span>Hotline hỗ trợ 24/7:</span>
-              <a href="tel:0988333888" className="text-amber-400 font-bold text-sm">
-                0988.333.888
+              <a href="tel:0886186777" className="text-amber-400 font-bold text-sm">
+                0886.186.777
               </a>
             </div>
           </div>

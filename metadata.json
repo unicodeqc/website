@@ -1,6 +1,6 @@
 {
-  "name": "Sơn Hải Vương - Dê, Gà & Hải Sản Premium",
-  "description": "Website nhà hàng cao cấp chuyên món Dê núi, Gà đồi và Hải sản tươi sống với không gian sang trọng, đặt bàn trực tuyến và Trợ lý AI tư vấn thực đơn.",
+  "name": "Nhà Hàng Dê Vườn Xoài - Đặc Sản Dê Núi, Gà Đồi & Hải Sản",
+  "description": "Nhà hàng Dê Vườn Xoài chuyên các món Dê núi, Gà đồi và Hải sản tươi sống tại Nghệ An. Đặt bàn trực tuyến & tư vấn thực đơn qua hotline 0886186777.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

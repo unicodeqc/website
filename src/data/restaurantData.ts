@@ -2,43 +2,43 @@ import { Branch, CustomerReview, VipRoom } from '../types';
 
 export const BRANCHES: Branch[] = [
   {
-    id: 'branch-tayho',
-    name: 'Sơn Hải Vương - Chi Nhánh Hồ Tây (Hà Nội)',
-    city: 'Hà Nội',
-    address: 'Số 88 Nguyễn Đình Thi, Phường Thụy Khuê, Q. Tây Hồ, Hà Nội',
-    phone: '024.3888.9999',
-    hotline: '0988.333.888',
+    id: 'branch-vinh',
+    name: 'Dê Vườn Xoài - Chi Nhánh TP. Vinh (Nghệ An)',
+    city: 'Nghệ An',
+    address: 'Đường V.I. Lê Nin, TP. Vinh, Tỉnh Nghệ An',
+    phone: '0886.186.777',
+    hotline: '0886.186.777',
     image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1000',
-    openingHours: '10:00 - 23:00 (Tất cả các ngày trong tuần)',
+    openingHours: '09:00 - 23:00 (Tất cả các ngày trong tuần)',
     totalVipRooms: 12,
     capacity: 350,
-    mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.863981044326!2d105.8163!3d21.0382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDAyJzE3LjUiTiAxMDXCsDQ4JzU4LjciRQ!5e0!3m2!1svi!2svn!4v1620000000000!5m2!1svi!2svn'
+    mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59850.51908869151!2d105.6517173!3d18.6734185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3139ce648a048a1b%3A0xb001d261e405a303!2sVinh%2C%20Nghe%20An%2C%20Vietnam!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s'
   },
   {
-    id: 'branch-q1',
-    name: 'Sơn Hải Vương - Chi Nhánh Bến Thành (TP. HCM)',
-    city: 'TP. Hồ Chí Minh',
-    address: 'Số 120 Nguyễn Du, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh',
-    phone: '028.3999.7777',
-    hotline: '0977.888.999',
+    id: 'branch-cualo',
+    name: 'Dê Vườn Xoài - Chi Nhánh Cửa Lò (Nghệ An)',
+    city: 'Nghệ An',
+    address: 'Đường Bình Minh, Thị xã Cửa Lò, Tỉnh Nghệ An',
+    phone: '0886.186.777',
+    hotline: '0886.186.777',
     image: 'https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&q=80&w=1000',
-    openingHours: '10:00 - 23:30 (Tất cả các ngày trong tuần)',
-    totalVipRooms: 16,
-    capacity: 450,
-    mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.49466813241!2d106.6952!3d10.7721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDQ2JzE5LjYiTiAxMDbCsDQxJzQyLjciRQ!5e0!3m2!1svi!2svn!4v1620000000000!5m2!1svi!2svn'
+    openingHours: '09:00 - 23:30 (Tất cả các ngày trong tuần)',
+    totalVipRooms: 10,
+    capacity: 400,
+    mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59850.51908869151!2d105.6517173!3d18.6734185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3139ce648a048a1b%3A0xb001d261e405a303!2sVinh%2C%20Nghe%20An%2C%20Vietnam!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s'
   },
   {
-    id: 'branch-danang',
-    name: 'Sơn Hải Vương - Chi Nhánh Bạch Đằng (Đà Nẵng)',
-    city: 'Đà Nẵng',
-    address: 'Số 230 Bạch Đằng, Phường Phước Ninh, Q. Hải Châu, Đà Nẵng',
-    phone: '0236.3666.888',
-    hotline: '0966.555.666',
+    id: 'branch-dienchau',
+    name: 'Dê Vườn Xoài - Chi Nhánh Diễn Châu (Nghệ An)',
+    city: 'Nghệ An',
+    address: 'Quốc Lộ 1A, Thị Trấn Diễn Châu, Tỉnh Nghệ An',
+    phone: '0886.186.777',
+    hotline: '0886.186.777',
     image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=1000',
-    openingHours: '10:00 - 23:00 (Tất cả các ngày trong tuần)',
+    openingHours: '09:00 - 23:00 (Tất cả các ngày trong tuần)',
     totalVipRooms: 8,
     capacity: 280,
-    mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.110292023!2d108.222!3d16.061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDAzJzM5LjYiTiAxMDjCsDEzJzE5LjIiRQ!5e0!3m2!1svi!2svn!4v1620000000000!5m2!1svi!2svn'
+    mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59850.51908869151!2d105.6517173!3d18.6734185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3139ce648a048a1b%3A0xb001d261e405a303!2sVinh%2C%20Nghe%20An%2C%20Vietnam!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s'
   }
 ];
 
@@ -51,13 +51,13 @@ export const VIP_ROOMS: VipRoom[] = [
     minGuests: 8,
     maxGuests: 20,
     image: 'https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&q=80&w=1000',
-    features: ['Hệ thống Karaoke âm thanh JBL đỉnh cao', 'Phục vụ riêng 1-on-1 tại bàn', 'View trực diện Hồ Tây / Phố đi bộ', 'Nhà vệ sinh riêng cao cấp'],
+    features: ['Hệ thống Karaoke âm thanh đỉnh cao', 'Phục vụ riêng 1-on-1 tại bàn', 'Không gian thoáng mát mang hơi thở Vườn Xoài', 'Nhà vệ sinh riêng cao cấp'],
     minimumSpendVnd: 5000000
   },
   {
     id: 'vip-sonthuy',
-    name: 'Phòng VIP Sơn Thủy 02',
-    subtitle: 'Không gian ấm cúng sang trọng cho tiệc gia đình',
+    name: 'Phòng VIP Vườn Xoài 02',
+    subtitle: 'Không gian ấm cúng sang trọng cho tiệc gia đình & bạn bè',
     capacity: '6 - 12 khách',
     minGuests: 6,
     maxGuests: 12,
@@ -86,9 +86,9 @@ export const REVIEWS: CustomerReview[] = [
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200',
     rating: 5,
     date: '15/07/2026',
-    dishOrdered: 'Set Tiệc "Sơn Hải Vương Giả" & Tôm Hùm Bỏ Lò',
-    branchName: 'Sơn Hải Vương Hồ Tây',
-    content: 'Tôi thường xuyên tiếp đối tác quan trọng tại phòng VIP Hoàng Gia. Dê ủ trấu ngọt mềm không bị hôi, tôm hùm bơi tại bể rất tươi. Nhân viên phục vụ rất tinh tế, chuyên nghiệp và lịch sự.',
+    dishOrdered: 'Dê Ủ Trấu & Tôm Hùm Bỏ Lò',
+    branchName: 'Dê Vườn Xoài TP. Vinh',
+    content: 'Tôi thường xuyên tiếp đối tác quan trọng tại Dê Vườn Xoài. Dê ủ trấu ngọt mềm thơm phức, không hôi, tôm hùm bơi tại bể rất tươi. Nhân viên phục vụ rất chu đáo và chuyên nghiệp.',
     verified: true
   },
   {
@@ -99,8 +99,8 @@ export const REVIEWS: CustomerReview[] = [
     rating: 5,
     date: '02/07/2026',
     dishOrdered: 'Gà Đồi Nướng Lu & Lẩu Hải Sản',
-    branchName: 'Sơn Hải Vương Quận 1',
-    content: 'Tổ chức sinh nhật cho ông xã ở đây cực kỳ ưng ý. Nhà hàng hỗ trợ trang trí bóng bong bóng và hoa tươi miễn phí. Gà nướng lu da giòn rụm, lẩu hải sản đồ nhúng tươi bơi lội.',
+    branchName: 'Dê Vườn Xoài Nghệ An',
+    content: 'Tổ chức sinh nhật cho gia đình ở Dê Vườn Xoài cực kỳ ưng ý. Không gian đẹp, rộng rãi. Gà nướng lu da giòn rụm, dê tái chanh tươi ngọt!',
     verified: true
   },
   {
@@ -111,27 +111,28 @@ export const REVIEWS: CustomerReview[] = [
     rating: 5,
     date: '20/06/2026',
     dishOrdered: 'Dê Tái Chanh & Cua Cà Mau Sốt Trứng Muối',
-    branchName: 'Sơn Hải Vương Đà Nẵng',
-    content: 'Hương vị món ăn ở Sơn Hải Vương xử lý mắm tôm và riềng mẻ rất chuẩn vị Bắc nhưng vẫn vừa miệng với du khách phương Nam. Trợ lý AI gợi ý thực đơn trên website chính xác tới 95%!',
+    branchName: 'Dê Vườn Xoài Cửa Lò',
+    content: 'Hương vị thịt dê tại Dê Vườn Xoài Nghệ An chế biến rất chuẩn vị, chấm tương nếp đậm đà. Đặt bàn qua hotline 0886186777 vô cùng nhanh chóng.',
     verified: true
   }
 ];
 
 export const FAQS = [
   {
-    q: 'Nhà hàng có dịch vụ bắt hải sản trực tiếp tại bể không?',
-    a: 'Có. Tất cả 3 chi nhánh đều sở hữu hệ thống bể kính đại dương tiêu chuẩn. Quý khách có thể tự tay lựa chọn Tôm hùm, Cua Cà Mau, Cá Bớp, Hàu Sữa và cân tươi tại chỗ trước khi bếp trưởng chế biến.'
+    q: 'Nhà hàng Dê Vườn Xoài có phục vụ hải sản tươi sống bắt tại bể không?',
+    a: 'Có. Dê Vườn Xoài sở hữu hệ thống bể kính hải sản tươi sống. Quý khách có thể tự tay lựa chọn Tôm hùm, Cua Cà Mau, Cá Bớp, Hàu Sữa và cân tươi tại chỗ trước khi chế biến.'
   },
   {
-    q: 'Đặt phòng VIP có tính phí phụ thu hay đặt cọc không?',
-    a: 'Nhà hàng miễn phí phí phòng VIP cho các hóa đơn đạt mức tiêu chuẩn tối thiểu. Quý khách vui lòng đặt trước 2 - 4 tiếng qua website hoặc Hotline để được hỗ trợ giữ phòng và trang trí tiệc theo yêu cầu.'
+    q: 'Đặt phòng VIP tại Dê Vườn Xoài có tính phí phụ thu không?',
+    a: 'Nhà hàng miễn phí phí phòng VIP cho các hóa đơn đạt mức tiêu chuẩn tối thiểu. Quý khách vui lòng đặt trước qua Hotline 0886186777 để được giữ phòng và trang trí tiệc theo yêu cầu.'
   },
   {
-    q: 'Nhà hàng có thực đơn chế biến sẵn cho người ăn kiêng / không ăn cay không?',
-    a: 'Tất cả các món ăn tại Sơn Hải Vương đều có thể điều chỉnh độ cay, ngọt hoặc gia vị theo yêu cầu riêng của quý khách. Bạn cũng có thể dùng công cụ Trợ Lý AI Gọi Món để nhận thực đơn tùy chỉnh phù hợp!'
+    q: 'Nhà hàng có điều chỉnh gia vị theo yêu cầu không?',
+    a: 'Tất cả các món ăn tại Dê Vườn Xoài đều có thể điều chỉnh độ cay, ngọt hoặc gia vị theo yêu cầu riêng của quý khách. Bạn cũng có thể dùng công cụ Trợ Lý AI Gọi Món để nhận gợi ý thực đơn phù hợp!'
   },
   {
     q: 'Có chỗ đỗ ô tô và dịch vụ giữ xe miễn phí không?',
-    a: 'Tất cả các chi nhánh đều có bãi đỗ xe ô tô 4 - 45 chỗ rộng rãi, bảo vệ trông giữ xe 24/7 hoàn toàn miễn phí cho thực khách.'
+    a: 'Dê Vườn Xoài có bãi đỗ xe ô tô rộng rãi, có bảo vệ trông giữ xe hoàn toàn miễn phí cho thực khách.'
   }
 ];
+

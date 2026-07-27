@@ -62,7 +62,7 @@ export const SpecialtiesSection: React.FC<SpecialtiesSectionProps> = ({ onSelect
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-zinc-100 tracking-tight">
             Tam Đại Đặc Sản <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500">
-              Làm Nên Thương Hiệu Sơn Hải Vương
+              Làm Nên Thương Hiệu Dê Vườn Xoài
             </span>
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base font-light leading-relaxed">

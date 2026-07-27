@@ -71,7 +71,7 @@ export const AiSommelierModal: React.FC<AiSommelierModalProps> = ({
             </div>
             <div>
               <h3 className="font-serif text-xl font-bold text-[#f5f2ed] flex items-center gap-2">
-                Trợ Lý AI Gọi Món Sơn Hải
+                Trợ Lý AI Gọi Món Dê Vườn Xoài
               </h3>
               <p className="text-xs text-[#D4AF37] uppercase tracking-wider font-medium">Chuyên gia thiết kế menu & Sommelier rượu vang</p>
             </div>

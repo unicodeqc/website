@@ -35,10 +35,10 @@ export const Footer: React.FC = () => {
                 <span className="text-[#D4AF37] text-[10px] uppercase tracking-[0.3em] font-medium">LOCATIONS</span>
               </div>
               <h3 className="font-serif text-2xl font-bold text-[#f5f2ed]">
-                Ghé Thăm Sơn Hải Vương
+                Ghé Thăm Dê Vườn Xoài
               </h3>
               <p className="text-xs text-[#f5f2ed]/50 mt-1 font-light">
-                3 Chi nhánh tọa lạc tại những vị trí trung tâm sầm uất bậc nhất Hà Nội, Sài Gòn và Đà Nẵng.
+                Hệ thống chi nhánh Dê Vườn Xoài phục vụ thực khách tại Nghệ An (TP. Vinh, Cửa Lò, Diễn Châu).
               </p>
             </div>
 
@@ -134,7 +134,7 @@ export const Footer: React.FC = () => {
               CHƯƠNG TRÌNH KHÁCH HÀNG THƯỢNG HẠNG
             </span>
             <h4 className="font-serif text-2xl font-bold text-[#f5f2ed]">
-              Đăng Ký Thẻ Hội Viên Sơn Hải VIP
+              Đăng Ký Thẻ Hội Viên Dê Vườn Xoài VIP
             </h4>
             <p className="text-xs text-[#f5f2ed]/60 max-w-md font-light">
               Nhận voucher 500,000 VNĐ cho lần đặt bàn tiếp theo, ưu tiên đặt phòng VIP và nhận quà tặng Rượu Ủ Chum vào ngày sinh nhật!
@@ -171,9 +171,9 @@ export const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-xs text-[#f5f2ed]/40 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <div className="w-7 h-7 border border-[#D4AF37] text-[#D4AF37] font-serif font-bold text-xs flex items-center justify-center">
-            S
+            D
           </div>
-          <span className="font-serif font-bold text-[#f5f2ed]/80">Sơn Hải Vương Restaurant Fine Dining</span>
+          <span className="font-serif font-bold text-[#f5f2ed]/80">Nhà Hàng Dê Vườn Xoài - Nghệ An</span>
           <span>© 2026 All Rights Reserved.</span>
         </div>
 

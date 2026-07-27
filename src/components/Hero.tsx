@@ -36,7 +36,7 @@ export const Hero: React.FC<HeroProps> = ({
       <div className="absolute inset-0 z-0">
         <img
           src={heroBg}
-          alt="Sơn Hải Vương Luxury Banquet"
+          alt="Dê Vườn Xoài Luxury Banquet"
           className="w-full h-full object-cover object-center opacity-40 scale-105 transition-transform duration-10000"
           referrerPolicy="no-referrer"
         />
@@ -94,7 +94,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div className="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-zinc-800/80">
               <div className="space-y-1 text-center lg:text-left">
                 <div className="text-xl sm:text-2xl font-bold font-serif text-amber-400">03+</div>
-                <div className="text-xs text-zinc-400 font-medium">Chi nhánh VIP Toàn quốc</div>
+                <div className="text-xs text-zinc-400 font-medium">Chi nhánh VIP tại Nghệ An</div>
               </div>
               <div className="space-y-1 text-center lg:text-left">
                 <div className="text-xl sm:text-2xl font-bold font-serif text-amber-400">100%</div>

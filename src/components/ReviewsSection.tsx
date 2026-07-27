@@ -10,7 +10,7 @@ export const ReviewsSection: React.FC = () => {
   const [authorName, setAuthorName] = useState('');
   const [rating, setRating] = useState(5);
   const [dishOrdered, setDishOrdered] = useState('');
-  const [branchName, setBranchName] = useState('Sơn Hải Vương Hồ Tây');
+  const [branchName, setBranchName] = useState('Dê Vườn Xoài TP. Vinh');
   const [content, setContent] = useState('');
 
   const handleAddReview = (e: React.FormEvent) => {
@@ -37,7 +37,7 @@ export const ReviewsSection: React.FC = () => {
     setModalOpen(false);
     setAuthorName('');
     setContent('');
-    alert('Cảm ơn bạn đã gửi đánh giá trải nghiệm tại Sơn Hải Vương!');
+    alert('Cảm ơn bạn đã gửi đánh giá trải nghiệm tại Dê Vườn Xoài!');
   };
 
   return (
@@ -55,7 +55,7 @@ export const ReviewsSection: React.FC = () => {
               Cảm Nhận Của Thực Khách
             </h2>
             <p className="text-zinc-400 text-xs sm:text-sm mt-1 max-w-xl">
-              Hơn 10,000+ bữa tiệc Fine Dining được phục vụ thành công tại Sơn Hải Vương. Dưới đây là những đánh giá chân thực từ thực khách.
+              Hơn 10,000+ bữa tiệc được phục vụ thành công tại Dê Vườn Xoài Nghệ An. Dưới đây là những đánh giá chân thực từ thực khách.
             </p>
           </div>
 

@@ -83,7 +83,7 @@ export const ReservationModal: React.FC<ReservationModalProps> = ({
           <div>
             <h3 className="font-serif text-2xl font-bold text-[#f5f2ed] flex items-center gap-2">
               <Calendar className="w-5 h-5 text-[#D4AF37]" />
-              {confirmedBooking ? 'Thẻ Đặt Bàn Đã Xác Nhận' : 'Đặt Bàn Sơn Hải Vương'}
+              {confirmedBooking ? 'Thẻ Đặt Bàn Đã Xác Nhận' : 'Đặt Bàn Dê Vườn Xoài'}
             </h3>
             <p className="text-xs text-[#D4AF37] tracking-wider uppercase font-medium mt-0.5">Giữ chỗ miễn phí 100% • Xác nhận tức thì</p>
           </div>
