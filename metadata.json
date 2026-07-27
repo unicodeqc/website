@@ -1,0 +1,6 @@
+{
+  "name": "Sơn Hải Vương - Dê, Gà & Hải Sản Premium",
+  "description": "Website nhà hàng cao cấp chuyên món Dê núi, Gà đồi và Hải sản tươi sống với không gian sang trọng, đặt bàn trực tuyến và Trợ lý AI tư vấn thực đơn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
